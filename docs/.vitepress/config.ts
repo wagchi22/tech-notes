@@ -220,7 +220,7 @@ export default defineConfig({
           { text: "⚙️ Ajustes de dispositivos", link: "/artigos/ajustes-de-dispositivos" },
           { text: "🍿 Como configurar um Servarr", link: "/artigos/como-configurar-um-servarr" },
           { text: "🖥️ Como instalar e usar o Docker", link: "/artigos/como-instalar-e-usar-o-docker" },
-          { text: "📈 Como instalar e usar o WinMTR", link: "/artigos/como-instalar-e-usar-o-winmtr" },
+          { text: "📈 Como instalar e usar o MTR", link: "/artigos/como-instalar-e-usar-o-mtr" },
           { text: "📦 Como usar o Winget", link: "/artigos/como-usar-o-winget" }
         ]
       },
