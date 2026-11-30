@@ -11,3 +11,6 @@
 - **Mostrar o Gemini no Chrome na bandeja do sistema:** Desativado
 - **Continue navegando com o Gemini ao abrir novas guias:** Desativado
 - **Notificações do Gmail na área de trabalho:** Ativado
+- **Extensões:**
+    - [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) com filtro `Completo`
+    - [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb)
