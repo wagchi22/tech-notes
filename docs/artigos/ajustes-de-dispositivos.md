@@ -103,7 +103,7 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário ajustar 
 
 [Tipos de configuração rede](https://forum.adrenaline.com.br/threads/configuracao-de-roteadores-repetidores-dicas-duvidas-e-configuracoes.682601/)
 
-[Diagnóstico de rede com o MTR](como-instalar-e-usar-o-mtr.md)
+[Diagnóstico de rede com o MTR](como-usar-o-mtr.md)
 
 [O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
 
