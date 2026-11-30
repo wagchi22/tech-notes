@@ -8,7 +8,7 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "@binarynoir/vitepress-reading-time-tag": "^0.1.10",
+    "@binarynoir/vitepress-reading-time-tag": "^0.1.11",
     "vitepress": "latest",
     "vue": "latest"
   },
