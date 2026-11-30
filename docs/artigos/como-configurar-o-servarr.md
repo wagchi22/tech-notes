@@ -1,11 +1,9 @@
-# Como configurar um Servarr
+# Como configurar o Servarr
 
-Autor <span class="author">wagchi22</span>
-Data <span class="publish-date">24 Nov, 2026</span>
-Leitura [[readingTime]]
-Tags [[tag: servarr]] [[tag: linux]]
-
-> Artigo rápido de configuração de um Servarr.
+<span class="author">Autor: wagchi22</span>
+<span class="publish-date">Data: 24 Nov, 2026</span>
+[[readingTime]]
+[[tag: Servarr]][[tag: Linux]]
 
 ## Diretórios
 
@@ -15,24 +13,24 @@ Crie a árvore de diretórios:
 E:/
 └── data/
     └── media/
-        ├── downloads/
-            ├── movies/
-            └── tv/
         ├── movies/
         └── tv/
+    └── downloads/
 ```
 
 ## Rede
 
-Defina um IP estático no adaptador de rede e anote-o.
+:::warning ⚠️ IP estático
+Defina um IP estático no adaptador de rede.
+:::
 
 ## Docker
 
 :::tip ✅ Dicas
-[Como instalar o Docker](como-instalar-e-usar-o-docker.md)
-
-[Conteúdo do docker-compose.yml](https://raw.githubusercontent.com/wagchi22/tech-notes/refs/heads/main/docker-compose.yml)
+[Como configurar o Docker](como-configurar-o-docker.md)
 :::
+
+Utilize o [docker-compose.yml](https://raw.githubusercontent.com/wagchi22/tech-notes/refs/heads/main/docker-compose.yml).
 
 ### Engine
 
@@ -70,16 +68,12 @@ A maioria das imagens ao ser iniciada geram credências temporárias localizado 
 
 ### qBittorrent
 
-- **Modo de gerenciamento de torrents:** Automático
-- **Locais de salvamento:** 
-  - **Padrão:** /data/downloads
-  - **Categoria movies:** /data/downloads/movies
-  - **Categoria tv:** /data/downloads/tv
+- **Local de salvamento:** /data/downloads
 - **Limite de proporção:** 0
 
 ### Prowlarr
 
-[Indexador do Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/)
+Instale o [Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/).
 
 ### Radarr
 
@@ -108,7 +102,7 @@ A maioria das imagens ao ser iniciada geram credências temporárias localizado 
   - **Cor da legenda:** Amarelo
   - **Formato HDR:** Forçar ativação
 - **TV:**
-  - **Clear Voice:** +3
+  - **Clear Voice:** Nível 3
 
 #### Descobrindo o Jellyfin na rede
 
@@ -162,3 +156,17 @@ Não compartilhe capturas contendo o QR code.
 :::
 
 [Página do Jelly Notify](https://github.com/wagchi22/jelly-notify)
+
+## Gerencimento
+
+### Electorrent
+
+[Baixe](https://github.com/tympanix/Electorrent) e instale.
+
+Configure a conexão com o qBittorrent.
+
+Defina em Settings:
+
+- **System Startup:** Start in background
+- **Always prompt for upload options:** Ativado
+- **Magnet Links:** Ativado

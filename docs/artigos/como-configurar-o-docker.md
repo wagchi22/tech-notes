@@ -1,11 +1,9 @@
-# Como instalar e usar o Docker
+# Como configurar o Docker
 
-Autor <span class="author">wagchi22</span>
-Data <span class="publish-date">24 Nov, 2026</span>
-Leitura [[readingTime]]
-Tags [[tag: linux]] [[tag: automação]]
-
-> Artigo rápido de instalação do Docker.
+<span class="author">Autor: wagchi22</span>
+<span class="publish-date">Data: 24 Nov, 2026</span>
+[[readingTime]]
+[[tag: Linux]][[tag: Automação]]
 
 ## WSL
 

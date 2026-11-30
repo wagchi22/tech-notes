@@ -218,9 +218,9 @@ export default defineConfig({
         text: "Artigos",
         items: [
           { text: "⚙️ Ajustes de dispositivos", link: "/artigos/ajustes-de-dispositivos" },
-          { text: "🍿 Como configurar um Servarr", link: "/artigos/como-configurar-um-servarr" },
-          { text: "🖥️ Como instalar e usar o Docker", link: "/artigos/como-instalar-e-usar-o-docker" },
-          { text: "📈 Como instalar e usar o MTR", link: "/artigos/como-instalar-e-usar-o-mtr" },
+          { text: "🍿 Como configurar o Servarr", link: "/artigos/como-configurar-o-servarr" },
+          { text: "🖥️ Como configurar o Docker", link: "/artigos/como-configurar-o-docker" },
+          { text: "📈 Como usar o MTR", link: "/artigos/como-usar-o-mtr" },
           { text: "📦 Como usar o Winget", link: "/artigos/como-usar-o-winget" }
         ]
       },
@@ -249,7 +249,7 @@ export default defineConfig({
           md as unknown as Parameters<typeof readingTimeTag>[0],
           {
             render: ({ minutes }) =>
-              `<span class="reading-time">${minutes} min</span>`,
+              `<span class="reading-time">Leitura: ${minutes} min</span>`,
           }
         );
 

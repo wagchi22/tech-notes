@@ -1,11 +1,9 @@
 # Ajustes de dispositivos
 
-Autor <span class="author">wagchi22</span>
-Data <span class="publish-date">24 Nov, 2026</span>
-Leitura [[readingTime]]
-Tags [[tag: Ajustes]] [[tag: Dispositivos]]
-
-> Ajustes pessoais com foco em qualidade e desempenho.
+<span class="author">Autor: wagchi22</span>
+<span class="publish-date">Data: 24 Nov, 2026</span>
+[[readingTime]]
+[[tag: Ajustes]][[tag: Dispositivos]]
  
 ## TV LG
 
@@ -77,7 +75,7 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário ajustar 
 
 - **Aprimoramentos do Waves MaxxAudioPro:** Desativado
 - **Aprimoramento de áudio do dispositivo:** Voice Clarity
-- **Volume/Sensibilidade do microfone:** +10dB
+- **Volume/Sensibilidade do microfone:** +10.0 dB
 - **Aceleração do mouse (Windows e jogos):** Desativado
 - **Plano de energia:** Alto desempenho
 - **Adaptador Wi-Fi:**
@@ -97,19 +95,19 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário ajustar 
 
 :::tip ✅ Dicas
 
-[DNS do ISP manipula TTL](https://www.reddit.com/r/HomeNetworking/s/jyoxEamZWm)
+[DNS do provedor pode manipular o TTL](https://www.reddit.com/r/HomeNetworking/s/jyoxEamZWm)
 
-[Posicionando roteador](https://www.tp-link.com/br/support/faq/455/)
+[Posicionando melhor o roteador](https://www.tp-link.com/br/support/faq/455/)
 
-[Ligue equipamentos direto no modem](https://forum.adrenaline.com.br/threads/problema-serio-com-bufferbloat.692012/post-1075993822)
+[Ligando os equipamentos direto no modem](https://forum.adrenaline.com.br/threads/problema-serio-com-bufferbloat.692012/post-1075993822)
 
 [Tipos de configuração rede](https://forum.adrenaline.com.br/threads/configuracao-de-roteadores-repetidores-dicas-duvidas-e-configuracoes.682601/)
 
-[Diagnóstico de rede com MTR](como-instalar-e-usar-o-mtr.md)
+[Diagnóstico de rede com o MTR](como-instalar-e-usar-o-mtr.md)
 
-[O que é e como resolver Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
+[O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
 
-[OpenWRT no Raspberry](https://viniciuspaes.com/openwrt/tutorial-resolver-problema-bufferbloat-openwrt/)
+[Instalando oOpenWRT no Raspberry](https://viniciuspaes.com/openwrt/tutorial-resolver-problema-bufferbloat-openwrt/)
 :::
 
 - **DNS:** Automático (ou use [dnsbench](https://github.com/ialexsilva/dnsbench-cli))

@@ -1,16 +1,15 @@
-# Como instalar e usar o MTR
+# Como usar o MTR
 
-Autor <span class="author">wagchi22</span>
-Data <span class="publish-date">24 Nov, 2026</span>
-Leitura [[readingTime]]
-Tags [[tag: rede]] [[tag: desempenho]]
-
-> Artigo rápido de instalação e uso do MTR.
+<span class="author">Autor: wagchi22</span>
+<span class="publish-date">Data: 24 Nov, 2026</span>
+[[readingTime]]
+[[tag: Redes]][[tag: Desempenho]]
 
 ## MTR 
 
 :::tip ✅ Teste
-Execute o teste no exato momento de lentidão ou travamentos via cabo Ethernet e com no mínimo 100 pacotes de amostragem.
+Execute o teste no exato momento de lentidão ou travamentos.<br>
+Use cabo Ethernet e com no mínimo 100 pacotes de amostragem.
 :::
 
 ### Nativo (recomendado)

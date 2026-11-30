@@ -1,11 +1,9 @@
 # Como usar o Winget
 
-Autor <span class="author">wagchi22</span>
-Data <span class="publish-date">24 Nov, 2026</span>
-Leitura [[readingTime]]
-Tags [[tag: windows]] [[tag: pacotes]]
-
-> Artigo rápido de como usar o Winget.
+<span class="author">Autor: wagchi22</span>
+<span class="publish-date">Data: 24 Nov, 2026</span>
+[[readingTime]]
+[[tag: Windows]][[tag: Pacotes]]
 
 ## Winget
 
