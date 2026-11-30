@@ -33,6 +33,9 @@ mtr -r -4 -n -c 100 reddit.com
 
 # Testar IPv6
 mtr -r -6 -n -c 100 reddit.com
+
+# Testar ambos
+mtr -r -4 -n -c 100 reddit.com; mtr -r -6 -n -c 100 reddit.com
 ```
 
 ### WinMTR
