@@ -7,12 +7,8 @@
  
 ## TV LG
 
-:::tip ✅ Fontes
-[RTINGS](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)
-
-[HDTVTest](https://www.youtube.com/@hdtvtest)
-
-[ResetEra](https://www.resetera.com/threads/lg-2017-2026-oleds-optimized-settings-for-xbox-one-series-x-s-ps4-ps5-switch-1-2-pc-and-webos-movies-sdr-hdr-dv.73304/)
+:::tip ✅ Referências
+[Guia de calibração de TV do RTINGS](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)
 :::
 
 :::info ℹ️ Modo de Imagem Vivo
@@ -68,9 +64,8 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário testar e
 - **Resolução:** Automático
 - **Faixa RGB:** Automático
 - **HDR:** Quando compatível
-- **Ajuste do HDR:** 
-    - **Console:** 1-2 quase invisível e 3 no mínimo
-    - **Jogos:** Veja acima em `Fontes` 
+- **Calibração do HDR:** Quase invisível (1-2) mínimo (3)
+    - **Em jogos:** Acesse [HDTVTest](https://www.youtube.com/@hdtvtest) ou [ResetEra](https://www.resetera.com/threads/lg-2017-2026-oleds-optimized-settings-for-xbox-one-series-x-s-ps4-ps5-switch-1-2-pc-and-webos-movies-sdr-hdr-dv.73304/)  
 
 ## PC Dell
 
