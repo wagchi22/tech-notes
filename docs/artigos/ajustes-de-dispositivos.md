@@ -20,15 +20,15 @@ Contras: Desativa opções avançadas como o `HGiG`.
 - **Energy Saving:** Desativado
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
-- **Modo de Imagem SDR/HDR:** Padrão/Vivo
+- **Modo de Imagem SDR/HDR:** Avançado/Vivo
 - **Just Scan:** Ativado
-- **Backlight SDR/HDR:** 80/100
+- **Backlight SDR/HDR:** 60/100
 - **Contraste SDR/HDR:** 90/100
 - **Brilho:** 50
 - **Nitidez:** 0
 - **Cor SDR/HDR:** 50/70
 - **Tom:** 0
-- **Temperatura de cor:** Warm 40
+- **Temperatura de cor:** Quente 40
 - **Gama:** 2.2
 - **Nível de Preto:** Automático
 - **Gama de Cores:** Automático
@@ -43,7 +43,7 @@ Contras: Desativa opções avançadas como o `HGiG`.
 - **Eye Care:** Desativado
 - **Eye Comfort:** Desativado
 - **Cinema Real:** Ativado
-- **Full LED:** Médio
+- **Full LED:** Alto
 - **TruMotion:** Desativado
 - **Modo de Som:** Padrão
     - **Volume Automático:** Ativado
