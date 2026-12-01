@@ -156,7 +156,7 @@ docker inspect -f '{{.HostConfig.NetworkMode}}' jellyfin
 Não compartilhe capturas contendo o QR code.
 :::
 
-[Página do Jelly Notify](https://github.com/wagchi22/jelly-notify)
+Veja no [GitHub](https://github.com/wagchi22/jelly-notify).
 
 ## Gerencimento
 
