@@ -47,6 +47,7 @@ Contras: Desativa opções avançadas como o `HGiG`.
 - **TruMotion:** Desativado
 - **Modo de Som:** Padrão
     - **Volume Automático:** Ativado
+    - **Controle de Volume:** Alto
 
 ## Fire TV
 
