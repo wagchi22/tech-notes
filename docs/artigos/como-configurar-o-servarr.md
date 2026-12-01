@@ -102,7 +102,7 @@ Instale o [Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/).
   - **Cor da legenda:** Amarelo
   - **Formato HDR:** Forçar ativação
 - **TV:**
-  - **Clear Voice:** Nível 3
+  - **Clear Voice:** Ativado
 
 #### Descobrindo o Jellyfin na rede
 

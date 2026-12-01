@@ -7,42 +7,47 @@
  
 ## TV LG
 
-:::tip ✅ Dicas
+:::tip ✅ Fontes
 [RTINGS](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)
 
-[P40L0](https://raw.githubusercontent.com/P40L0X/P40L0-Image-Archive/main/Patreon/LG_OLEDs_2026+_Chart_Modern_P40L0_v2.png)
+[HDTVTest](https://www.youtube.com/@hdtvtest)
+
+[ResetEra](https://www.resetera.com/threads/lg-2017-2026-oleds-optimized-settings-for-xbox-one-series-x-s-ps4-ps5-switch-1-2-pc-and-webos-movies-sdr-hdr-dv.73304/)
 :::
 
-:::info Modo de Imagem Vivo
-Prós: Melhora a luminosidade em HDR especialmente em TVs de entrada (recomendado).
+:::info ℹ️ Modo de Imagem Vivo
+Prós: Imagem HDR mais brilhante em TVs de entrada (recomendado).
 
-Contras: Desativa algumas configurações avançadas de imagem como Mapeamento Dinâmico de Tons.
+Contras: Desativa opções avançadas como o `HGiG`.
 :::
 
 - **Energy Saving:** Desativado
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
-- **Modo de Imagem (SDR/HDR):** Padrão/Vivo
+- **Modo de Imagem SDR/HDR:** Padrão/Vivo
 - **Just Scan:** Ativado
-- **Backlight (SDR/HDR):** 70/100
-- **Contraste (SDR/HDR):** 90/100
+- **Backlight SDR/HDR:** 80/100
+- **Contraste SDR/HDR:** 90/100
 - **Brilho:** 50
 - **Nitidez:** 0
-- **Cor (SDR/HDR):** 50/70
+- **Cor SDR/HDR:** 50/70
 - **Tom:** 0
-- **Temperatura cor:** W40
-- **Gama:** Médio/2.2
+- **Temperatura de cor:** Warm 40
+- **Gama:** 2.2
 - **Nível de Preto:** Automático
 - **Gama de Cores:** Automático
-- **Cor/Contraste Dinâmico:** Desativado
+- **Cor Dinâmica:** Desativado `Alto para Vivo`
+- **Contraste Dinâmico:** Desativado `Alto para Vivo`
 - **Clear White:** Desativado
 - **Super Resolução:** Desativado
 - **Realce de Contorno:** Desativado
-- **Redução de Ruído/MPEG:** Desativado
-- **Mapeamento Dinâmico de Tons (jogos):** HGiG
-- **Eye Care/Comfort:** Desativado
+- **Redução de Ruído:** Desativado
+- **Redução de Ruído MPEG:** Desativado
+- **DTM em jogos:** HGiG `Ativado para Vivo`
+- **Eye Care:** Desativado
+- **Eye Comfort:** Desativado
 - **Cinema Real:** Ativado
-- **Local Dimming/Full LED:** Médio
+- **Full LED:** Médio
 - **TruMotion:** Desativado
 - **Modo de Som:** Padrão
     - **Volume Automático:** Ativado
@@ -57,7 +62,7 @@ Contras: Desativa algumas configurações avançadas de imagem como Mapeamento D
 ## PS5
 
 :::warning ⚠️ HDR
-Nem todos os jogos usam a calibração HDR do console sendo necessário ajustar cada jogo de forma independente.
+Nem todos os jogos usam a calibração HDR do console sendo necessário testar e ajustar cada jogo individualmente.
 :::
 
 - **Resolução:** Automático
@@ -65,18 +70,18 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário ajustar 
 - **HDR:** Quando compatível
 - **Ajuste do HDR:** 
     - **Console:** 1-2 quase invisível e 3 no mínimo
-    - **Jogos:** [HDTVTest](https://www.youtube.com/@hdtvtest)
+    - **Jogos:** Veja acima em `Fontes` 
 
 ## PC Dell
 
-:::tip ✅ Dicas
-[P40L0](https://www.resetera.com/threads/pc-gaming-optimized-the-ultimate-guide-including-nvidia-amd-cp-g-sync-freesync-hdr-best-settings.757693/)
+:::tip ✅ Outras otimizações
+[ResetEra](https://www.resetera.com/threads/pc-gaming-optimized-the-ultimate-guide-including-nvidia-amd-cp-g-sync-freesync-hdr-best-settings.757693/)
 :::
 
 - **Aprimoramentos do Waves MaxxAudioPro:** Desativado
 - **Aprimoramento de áudio do dispositivo:** Voice Clarity
-- **Volume/Sensibilidade do microfone:** +10.0 dB
-- **Aceleração do mouse (Windows e jogos):** Desativado
+- **Sensibilidade do microfone:** +10.0 dB
+- **Aceleração do mouse no Windows e em jogos:** Desativado
 - **Plano de energia:** Alto desempenho
 - **Adaptador Wi-Fi:**
     - **Economia de energia MIMO:** Sem SMPS
@@ -93,7 +98,7 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário ajustar 
 
 ## Roteador
 
-:::tip ✅ Dicas
+:::tip ✅ Tópicos interessantes
 
 [DNS do provedor pode manipular o TTL](https://www.reddit.com/r/HomeNetworking/s/jyoxEamZWm)
 
