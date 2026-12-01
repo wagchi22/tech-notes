@@ -58,20 +58,16 @@ Contras: Desativa opções avançadas como o `HGiG`.
 ## PS5
 
 :::warning ⚠️ HDR
-Nem todos os jogos usam a calibração HDR do console sendo necessário testar e ajustar cada jogo individualmente.
+Nem todos os jogos usam a calibração HDR do console.
 :::
 
 - **Resolução:** Automático
 - **Faixa RGB:** Automático
 - **HDR:** Quando compatível
 - **Calibração do HDR:** Quase invisível (1-2) mínimo (3)
-    - **Em jogos:** Acesse [HDTVTest](https://www.youtube.com/@hdtvtest) ou [ResetEra](https://www.resetera.com/threads/lg-2017-2026-oleds-optimized-settings-for-xbox-one-series-x-s-ps4-ps5-switch-1-2-pc-and-webos-movies-sdr-hdr-dv.73304/)  
+    - **Em jogos:** Pesquise na internet e teste como fica
 
 ## PC Dell
-
-:::tip ✅ Outras otimizações
-[ResetEra](https://www.resetera.com/threads/pc-gaming-optimized-the-ultimate-guide-including-nvidia-amd-cp-g-sync-freesync-hdr-best-settings.757693/)
-:::
 
 - **Aprimoramentos do Waves MaxxAudioPro:** Desativado
 - **Aprimoramento de áudio do dispositivo:** Voice Clarity
@@ -81,7 +77,7 @@ Nem todos os jogos usam a calibração HDR do console sendo necessário testar e
 - **Adaptador Wi-Fi:**
     - **Economia de energia MIMO:** Sem SMPS
     - **U-APSD:** Desativado
-- **Outros ajustes do Windows:** [Wintoys](https://bogdan-patraucean.github.io/about/wintoys/)
+- **Outros ajustes:** [Wintoys](https://bogdan-patraucean.github.io/about/wintoys/)
 
 ## Monitor Dell
 
