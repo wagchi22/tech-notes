@@ -14,40 +14,41 @@
 :::info ℹ️ Modo de Imagem Vivo
 Prós: Imagem HDR mais brilhante em TVs de entrada (recomendado).
 
-Contras: Desativa opções avançadas como o `HGiG`.
+Contras: Desativa opções avançadas como Mapeamento Dinâmico de Tons em `HGiG`.
 :::
+
+> Ajuste ideal seguindo o modo Vivo com a maioria das opções desbloqueadas.
 
 - **Energy Saving:** Desativado
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
-- **Modo de Imagem SDR/HDR:** Avançado/Vivo
 - **Just Scan:** Ativado
-- **Backlight SDR/HDR:** 60/100
-- **Contraste SDR/HDR:** 90/100
+- **Modo de Imagem:** Padrão
+- **Backlight:** 60 (100 em HDR)
+- **Contraste:** 85 (100 em HDR)
 - **Brilho:** 50
 - **Nitidez:** 0
-- **Cor SDR/HDR:** 50/70
+- **Cor:** 50 (70 em HDR)
 - **Tom:** 0
-- **Temperatura de cor:** Quente 40
+- **Temperatura de cor:** W40
 - **Gama:** 2.2
 - **Nível de Preto:** Automático
 - **Gama de Cores:** Automático
-- **Cor Dinâmica:** Desativado `Alto para Vivo`
-- **Contraste Dinâmico:** Desativado `Alto para Vivo`
+- **Cor Dinâmica:** Desativado (Alto em jogos HDR)
+- **Contraste Dinâmico:** Desativado (Alto em jogos HDR)
 - **Clear White:** Desativado
 - **Super Resolução:** Desativado
 - **Realce de Contorno:** Desativado
 - **Redução de Ruído:** Desativado
 - **Redução de Ruído MPEG:** Desativado
-- **DTM em jogos:** HGiG `Ativado para Vivo`
-- **Eye Care:** Desativado
+- **Mapeamento Dinâmico de Tons:** Desativado (Ativado em jogos HDR)
+- **Motion Eye Care:** Desativado
 - **Eye Comfort:** Desativado
 - **Cinema Real:** Ativado
 - **Full LED:** Alto
 - **TruMotion:** Desativado
-- **Modo de Som:** Padrão
-    - **Volume Automático:** Ativado
-    - **Controle de Volume:** Alto
+- **Modo de Som:** Padrão (Clear Voice em streaming)
+- **Volume Automático:** Ativado
 
 ## Fire TV
 
@@ -66,9 +67,13 @@ Nem todos os jogos usam a calibração HDR do console.
 - **Faixa RGB:** Automático
 - **HDR:** Quando compatível
 - **Calibração do HDR:** Quase invisível (1-2) mínimo (3)
-    - **Em jogos:** Pesquise na internet e teste como fica
+- **HDR em jogos:** Pesquise, teste e ajuste se necessário
 
 ## PC Dell
+
+:::tip ✅ Drivers
+Atualize os drivers para versões mais recentes disponíveis.
+:::
 
 - **Aprimoramentos do Waves MaxxAudioPro:** Desativado
 - **Aprimoramento de áudio do dispositivo:** Voice Clarity

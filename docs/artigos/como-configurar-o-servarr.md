@@ -101,9 +101,6 @@ Instale o [Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/).
   - **Tamanho da legenda:** 28
   - **Cor da legenda:** Amarelo
   - **Formato HDR:** Forçar ativação
-- **TV:**
-  - **Clear Voice:** Ativado
-  - **Nível:** 3
 
 #### Descobrindo o Jellyfin na rede
 
