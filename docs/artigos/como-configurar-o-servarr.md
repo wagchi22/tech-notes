@@ -106,14 +106,14 @@ Instale o [Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/).
 
 Modo de rede do Windows como `Privado` e WSL como `Mirrored`.
 
-Regras do Firewall/Hyper-V:
+Execute no terminal (administrador):
 
 ```powershell
-# Regra do Windows Firewall
+# Regras do Windows Firewall
 New-NetFirewallRule -DisplayName "Jellyfin WSL" -Direction Inbound -Protocol TCP -LocalPort 8096 -Action Allow
 New-NetFirewallRule -DisplayName "Jellyfin Discovery WSL" -Direction Inbound -Protocol UDP -LocalPort 7359 -Action Allow
 
-# Regra do Hyper-V/WSL
+# Regras do Hyper-V/WSL
 New-NetFirewallHyperVRule -Name "Jellyfin-TCP" -DisplayName "Jellyfin WSL TCP" -Direction Inbound -VMCreatorId '{40E0AC32-46A5-438A-A0B2-2B479E8F2E90}' -Protocol TCP -LocalPorts 8096 -Action Allow
 New-NetFirewallHyperVRule -Name "Jellyfin-UDP" -DisplayName "Jellyfin WSL UDP" -Direction Inbound -VMCreatorId '{40E0AC32-46A5-438A-A0B2-2B479E8F2E90}' -Protocol UDP -LocalPorts 7359 -Action Allow
 ```
