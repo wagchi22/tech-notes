@@ -102,9 +102,9 @@ Instale o [Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/).
   - **Cor da legenda:** Amarelo
   - **Formato HDR:** Forçar ativação
 
-#### Descobrindo o Jellyfin na rede
+#### Descobrindo o Jellyfin na rede em Docker
 
-Modo de rede do Windows como `Privado` e WSL como `Mirrored`.
+Use o tipo de perfil de rede como `Privada` e WSL como `Mirrored`.
 
 Execute no terminal (administrador):
 
