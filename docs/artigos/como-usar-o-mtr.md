@@ -12,8 +12,6 @@ Execute o teste no exato momento de lentidão ou travamentos.<br>
 Use cabo Ethernet e com no mínimo 100 pacotes de amostragem.
 :::
 
-### Nativo (recomendado)
-
 :::info ℹ️ Linux
 Requer Linux ou container para realizar o procedimento.
 :::
@@ -37,13 +35,3 @@ mtr -r -6 -n -c 100 reddit.com
 # Testar ambos
 mtr -r -4 -n -c 100 reddit.com; mtr -r -6 -n -c 100 reddit.com
 ```
-
-### WinMTR
-
-[Baixe](https://github.com/leeter/WinMTR-refresh) e execute.
-
-Em opções, desative `Resolve names`.
-
-Teste individualmente marcando `IPv4` ou `IPv6`.
-
-Em `Hosts`, insira um IP para teste e clique em `Start`.

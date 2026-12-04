@@ -12,5 +12,5 @@
 - **Continue navegando com o Gemini ao abrir novas guias:** Desativado
 - **Notificações do Gmail na área de trabalho:** Ativado
 - **Extensões:**
-    - [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) com filtro `Completo`
+    - [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh)
     - [Bitwarden](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb)

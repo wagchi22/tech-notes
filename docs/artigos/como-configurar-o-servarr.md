@@ -89,6 +89,7 @@ Instale o [Catálogo BeTor](https://catalogo.betor.top/guia/prowlarr/).
 
 ### Jellyfin
 
+- **Nome do servidor em Docker:** Altere para o nome do PC
 - **Agrupar filmes em coleções:** Ativado
 - **Escanear a biblioteca de mídia:** A cada 1 hora
 - **Aceleração de hardware:** Intel Quicksync

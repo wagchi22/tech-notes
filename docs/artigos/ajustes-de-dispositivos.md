@@ -23,15 +23,15 @@ Contras: Desativa opções avançadas como Mapeamento Dinâmico de Tons em `HGiG
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
 - **Just Scan:** Ativado
-- **Modo de Imagem:** Padrão
+- **Modo de Imagem:** Padrão (Avançado se bloquear opções)
 - **Backlight:** 60 (100 em HDR)
 - **Contraste:** 85 (100 em HDR)
 - **Brilho:** 50
 - **Nitidez:** 0
 - **Cor:** 50 (70 em HDR)
 - **Tom:** 0
-- **Temperatura de cor:** W40
-- **Gama:** 2.2
+- **Temperatura de cor:** Quente/W40
+- **Gama:** Médio/2.2
 - **Nível de Preto:** Automático
 - **Gama de Cores:** Automático
 - **Cor Dinâmica:** Desativado (Alto em jogos HDR)
@@ -97,8 +97,6 @@ Atualize os drivers para versões mais recentes disponíveis.
 
 :::tip ✅ Tópicos interessantes
 
-[DNS do provedor pode manipular o TTL](https://www.reddit.com/r/HomeNetworking/s/jyoxEamZWm)
-
 [Posicionando melhor o roteador](https://www.tp-link.com/br/support/faq/455/)
 
 [Ligando os equipamentos direto no modem](https://forum.adrenaline.com.br/threads/problema-serio-com-bufferbloat.692012/post-1075993822)
@@ -108,17 +106,16 @@ Atualize os drivers para versões mais recentes disponíveis.
 [Diagnóstico de rede com o MTR](como-usar-o-mtr.md)
 
 [O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
-
-[Instalando oOpenWRT no Raspberry](https://viniciuspaes.com/openwrt/tutorial-resolver-problema-bufferbloat-openwrt/)
 :::
 
-- **DNS:** Automático (ou use [dnsbench](https://github.com/ialexsilva/dnsbench-cli))
+- **DNS:** Automático
 - **MTU:** Automático
-- **WPS:** Desativado
 - **WMM:** Ativado
 - **Band Steering:** Desativado
-- **Largura de banda:** Mínimo (2.4 GHz) máximo (5 GHz+)
-- **Canal:** Automático (ou use [Acrylic Wifi Analyzer](https://www.acrylicwifi.com/en/wifi-analyzer/))
+- **Largura de banda:** Máximo
+- **Canal:** Automático
+- **QoS:** Limitado em 90%
+- **Criptografia:** WPA2/WPA3
 
 ## HD externo
 
