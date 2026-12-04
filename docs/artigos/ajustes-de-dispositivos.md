@@ -111,11 +111,15 @@ Atualize os drivers para versões mais recentes disponíveis.
 - **DNS:** Automático
 - **MTU:** Automático
 - **WMM:** Ativado
+- **OFDMA:** Ativado
+- **TWT:** Ativado
+- **BSS Color:** Ativado
 - **Band Steering:** Desativado
-- **Largura de banda:** Máximo
-- **Canal:** Automático
-- **QoS:** Limitado em 90%
 - **Criptografia:** WPA2/WPA3
+- **Largura de banda:** Máximo
+- **QoS:** Limitado em 90%
+- **Canal:** Automático
+- **Otimização automática de canal:** Ativado
 
 ## HD externo
 
