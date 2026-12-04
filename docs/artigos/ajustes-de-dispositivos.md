@@ -23,7 +23,7 @@ Contras: Desativa opções avançadas como Mapeamento Dinâmico de Tons em `HGiG
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
 - **Just Scan:** Ativado
-- **Modo de Imagem:** Padrão (Avançado se bloquear opções)
+- **Modo de Imagem:** Padrão/Avançado
 - **Backlight:** 60 (100 em HDR)
 - **Contraste:** 85 (100 em HDR)
 - **Brilho:** 50
