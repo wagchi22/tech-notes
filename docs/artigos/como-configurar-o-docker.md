@@ -8,7 +8,7 @@
 ## WSL
 
 :::info ℹ️ Linux
-Usaremos o Ubuntu como distribuição padrão do WSL.
+Usaremos o Ubuntu como distribuição padrão do WSL, cuja senha padrão de administrador é `ubuntu`.
 :::
 
 Execute no terminal:
