@@ -14,7 +14,7 @@
 :::info ℹ️ Modo de Imagem Vivo
 Prós: Imagem HDR mais brilhante em TVs de entrada (recomendado).
 
-Contras: Desativa opções avançadas como Mapeamento Dinâmico de Tons em `HGiG`.
+Contras: Desativa Mapeamento Dinâmico de Tons em `HGiG` e bloqueia Gama de Cores em `Estendido`.
 :::
 
 > Ajuste ideal seguindo o modo Vivo com a maioria das opções desbloqueadas.
@@ -23,7 +23,7 @@ Contras: Desativa opções avançadas como Mapeamento Dinâmico de Tons em `HGiG
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
 - **Just Scan:** Ativado
-- **Modo de Imagem:** Padrão/Avançado
+- **Modo de Imagem:** Padrão ou Avançado (o que tiver mais opções desbloqueadas)
 - **Backlight:** 60 (100 em HDR)
 - **Contraste:** 85 (100 em HDR)
 - **Brilho:** 50
@@ -108,7 +108,7 @@ Atualize os drivers para versões mais recentes disponíveis.
 [O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
 :::
 
-- **DNS:** Cloudflare/Google
+- **DNS:** Cloudflare (preferencial) Google (alternativo)
 - **MTU:** Automático
 - **WMM:** Ativado
 - **OFDMA:** Ativado
