@@ -108,7 +108,7 @@ Atualize os drivers para versões mais recentes disponíveis.
 [O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
 :::
 
-- **DNS:** Automático
+- **DNS:** Cloudflare/Google
 - **MTU:** Automático
 - **WMM:** Ativado
 - **OFDMA:** Ativado
