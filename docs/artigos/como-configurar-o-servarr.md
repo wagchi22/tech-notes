@@ -21,7 +21,7 @@ E:/
 ## Rede
 
 :::warning ⚠️ IP estático
-Defina um IP estático no adaptador de rede.
+Defina um IP estático para o host no roteador.
 :::
 
 ## Docker
