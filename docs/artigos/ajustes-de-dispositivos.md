@@ -115,7 +115,7 @@ Atualize os drivers para versões mais recentes disponíveis.
 - **TWT:** Ativado
 - **BSS Color:** Ativado
 - **Band Steering:** Desativado
-- **Criptografia:** WPA2/WPA3
+- **Criptografia:** WPA2 (WPA3 se suportado)
 - **Largura de banda:** Máximo
 - **QoS:** Limitado em 90%
 - **Canal:** Automático
