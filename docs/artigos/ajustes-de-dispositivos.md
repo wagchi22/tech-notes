@@ -11,43 +11,39 @@
 [Guia de calibração de TV do RTINGS](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)
 :::
 
-:::info ℹ️ Modo de Imagem Vivo
-Prós: Imagem HDR mais brilhante em TVs de entrada (recomendado).
-
-Contras: Desativa Mapeamento Dinâmico de Tons em `HGiG` e bloqueia Gama de Cores em `Estendido`.
+:::info ℹ️ Modo de Imagem HDR
+Usar `Vivo` torna a imagem mais brilhante, porém bloqueia o ajuste de algumas opções.
 :::
-
-> Ajuste ideal seguindo o modo Vivo com a maioria das opções desbloqueadas.
 
 - **Energy Saving:** Desativado
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
 - **Just Scan:** Ativado
-- **Modo de Imagem:** Padrão ou Avançado (o que tiver mais opções desbloqueadas)
-- **Backlight:** 60 (100 em HDR)
-- **Contraste:** 85 (100 em HDR)
+- **Modo de Imagem:** Avançado <span style="color: #ef4444;">(Vivo em HDR)</span> 
+- **Backlight:** 60 <span style="color: #ef4444;">(100 em HDR)</span> 
+- **Contraste:** 85 <span style="color: #ef4444;">(100 em HDR)</span> 
 - **Brilho:** 50
 - **Nitidez:** 0
-- **Cor:** 50 (70 em HDR)
+- **Cor:** 50 <span style="color: #ef4444;">(70 em HDR)</span> 
 - **Tom:** 0
 - **Temperatura de cor:** Quente/W40
 - **Gama:** Médio/2.2
 - **Nível de Preto:** Automático
-- **Gama de Cores:** Automático
-- **Cor Dinâmica:** Desativado (Alto em jogos HDR)
-- **Contraste Dinâmico:** Desativado (Alto em jogos HDR)
+- **Gama de Cores:** Automático <span style="color: #ef4444;">(exceto Vivo em HDR)</span> 
+- **Cor Dinâmica:** Desativado <span style="color: #ef4444;">(exceto Vivo em HDR)</span> 
+- **Contraste Dinâmico:** Desativado <span style="color: #ef4444;">(exceto Vivo em HDR)</span> 
+- **Mapeamento Dinâmico de Tons:** Desativado <span style="color: #ef4444;">(exceto Vivo em HDR)</span>
 - **Clear White:** Desativado
 - **Super Resolução:** Desativado
 - **Realce de Contorno:** Desativado
 - **Redução de Ruído:** Desativado
 - **Redução de Ruído MPEG:** Desativado
-- **Mapeamento Dinâmico de Tons:** Desativado (Ativado em jogos HDR)
 - **Motion Eye Care:** Desativado
 - **Eye Comfort:** Desativado
-- **Cinema Real:** Ativado
+- **Cinema Real:** Ativado <span style="color: #ef4444;">(automaticamente)</span>
 - **Full LED:** Alto
 - **TruMotion:** Desativado
-- **Modo de Som:** Padrão (Clear Voice em streaming)
+- **Modo de Som:** Padrão <span style="color: #ef4444;">(Clear Voice em streaming)</span>
 - **Volume Automático:** Ativado
 
 ## Fire TV
@@ -115,7 +111,7 @@ Atualize os drivers para versões mais recentes disponíveis.
 - **TWT:** Ativado
 - **BSS Color:** Ativado
 - **Band Steering:** Desativado
-- **Criptografia:** WPA2 (WPA3 se suportado)
+- **Criptografia:** WPA2/WPA3
 - **Largura de banda:** Máximo
 - **QoS:** Limitado em 90%
 - **Canal:** Automático
