@@ -19,20 +19,20 @@ Usar `Vivo` torna a imagem mais brilhante, porém bloqueia o ajuste de algumas o
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
 - **Just Scan:** Ativado
-- **Modo de Imagem:** Avançado <span style="color: #ef4444;">(Vivo em HDR)</span> 
-- **Backlight:** 60 <span style="color: #ef4444;">(100 em HDR)</span> 
-- **Contraste:** 85 <span style="color: #ef4444;">(100 em HDR)</span> 
+- **Modo de Imagem:** Avançado (Vivo em HDR) 
+- **Backlight:** 60 (100 em HDR) 
+- **Contraste:** 85 (100 em HDR) 
 - **Brilho:** 50
 - **Nitidez:** 0
-- **Cor:** 50 <span style="color: #ef4444;">(70 em HDR)</span> 
+- **Cor:** 50 (70 em HDR) 
 - **Tom:** 0
 - **Temperatura de cor:** Quente/W40
 - **Gama:** Médio/2.2
 - **Nível de Preto:** Automático
-- **Gama de Cores:** Automático <span style="color: #ef4444;">(exceto Vivo em HDR)</span> 
-- **Cor Dinâmica:** Desativado <span style="color: #ef4444;">(exceto Vivo em HDR)</span> 
-- **Contraste Dinâmico:** Desativado <span style="color: #ef4444;">(exceto Vivo em HDR)</span> 
-- **Mapeamento Dinâmico de Tons:** Desativado <span style="color: #ef4444;">(exceto Vivo em HDR)</span>
+- **Gama de Cores:** Automático (exceto Vivo em HDR) 
+- **Cor Dinâmica:** Desativado (exceto Vivo em HDR) 
+- **Contraste Dinâmico:** Desativado (exceto Vivo em HDR) 
+- **Mapeamento Dinâmico de Tons:** Desativado (exceto Vivo em HDR)
 - **Clear White:** Desativado
 - **Super Resolução:** Desativado
 - **Realce de Contorno:** Desativado
@@ -40,10 +40,10 @@ Usar `Vivo` torna a imagem mais brilhante, porém bloqueia o ajuste de algumas o
 - **Redução de Ruído MPEG:** Desativado
 - **Motion Eye Care:** Desativado
 - **Eye Comfort:** Desativado
-- **Cinema Real:** Ativado <span style="color: #ef4444;">(automaticamente)</span>
+- **Cinema Real:** Ativado (automaticamente)
 - **Full LED:** Alto
 - **TruMotion:** Desativado
-- **Modo de Som:** Padrão <span style="color: #ef4444;">(Clear Voice em streaming)</span>
+- **Modo de Som:** Padrão (Clear Voice em streaming)
 - **Volume Automático:** Ativado
 
 ## Fire TV
@@ -67,8 +67,10 @@ Nem todos os jogos usam a calibração HDR do console.
 
 ## PC Dell
 
-:::tip ✅ Drivers
+:::tip ✅ Dicas
 Atualize os drivers para versões mais recentes disponíveis.
+
+[Ajustes de sistema com Wintoys](https://bogdan-patraucean.github.io/about/wintoys/)
 :::
 
 - **Aprimoramentos do Waves MaxxAudioPro:** Desativado
@@ -79,7 +81,6 @@ Atualize os drivers para versões mais recentes disponíveis.
 - **Adaptador Wi-Fi:**
     - **Economia de energia MIMO:** Sem SMPS
     - **U-APSD:** Desativado
-- **Outros ajustes:** [Wintoys](https://bogdan-patraucean.github.io/about/wintoys/)
 
 ## Monitor Dell
 
@@ -91,7 +92,7 @@ Atualize os drivers para versões mais recentes disponíveis.
 
 ## Roteador
 
-:::tip ✅ Tópicos interessantes
+:::tip ✅ Dicas
 
 [Posicionando melhor o roteador](https://www.tp-link.com/br/support/faq/455/)
 
@@ -102,20 +103,16 @@ Atualize os drivers para versões mais recentes disponíveis.
 [Diagnóstico de rede com o MTR](como-usar-o-mtr.md)
 
 [O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
+
+[Análise de rede com WiFiman](https://wifiman.com/)
 :::
 
-- **DNS:** Cloudflare (preferencial) Google (alternativo)
-- **MTU:** Automático
-- **WMM:** Ativado
-- **OFDMA:** Ativado
-- **TWT:** Ativado
-- **BSS Color:** Ativado
+- **DNS:** Automático (configure no dispositivo se necessário)
 - **Band Steering:** Desativado
 - **Criptografia:** WPA2/WPA3
-- **Largura de banda:** Máximo
-- **QoS:** Limitado em 90%
 - **Canal:** Automático
-- **Otimização automática de canal:** Ativado
+- **Largura de banda:** Máximo
+- **QoS:** Limitado em 90% down/up
 
 ## HD externo
 
