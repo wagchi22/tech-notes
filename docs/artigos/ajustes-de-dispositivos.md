@@ -12,7 +12,7 @@
 :::
 
 :::info ℹ️ Modo de Imagem HDR
-Usar `Vivo` torna a imagem mais brilhante, porém bloqueia o ajuste de algumas opções.
+Usar `Vivo` torna a imagem mais brilhante mas bloqueia algumas opções como Mapeamento Dinâmico de Tons em `HGiG` (recomendado para jogos).
 :::
 
 - **Energy Saving:** Desativado
@@ -29,10 +29,10 @@ Usar `Vivo` torna a imagem mais brilhante, porém bloqueia o ajuste de algumas o
 - **Temperatura de cor:** Quente/W40
 - **Gama:** Médio/2.2
 - **Nível de Preto:** Automático
-- **Gama de Cores:** Automático (exceto Vivo em HDR) 
-- **Cor Dinâmica:** Desativado (exceto Vivo em HDR) 
-- **Contraste Dinâmico:** Desativado (exceto Vivo em HDR) 
-- **Mapeamento Dinâmico de Tons:** Desativado (exceto Vivo em HDR)
+- **Gama de Cores:** Automático (bloqueado no Vivo em HDR/usa Estendido por padrão) 
+- **Cor Dinâmica:** Desativado (bloqueado no Vivo em HDR/usa Alto por padrão) 
+- **Contraste Dinâmico:** Desativado (bloqueado no Vivo em HDR/usa Alto por padrão) 
+- **Mapeamento Dinâmico de Tons:** Desativado (bloqueado no Vivo em HDR/usa Ativado por padrão)
 - **Clear White:** Desativado
 - **Super Resolução:** Desativado
 - **Realce de Contorno:** Desativado
@@ -68,7 +68,7 @@ Nem todos os jogos usam a calibração HDR do console.
 ## PC Dell
 
 :::tip ✅ Dicas
-Atualize os drivers para versões mais recentes disponíveis.
+Atualize os drivers com [SupportAssist](https://www.dell.com/support/contents/pt-br/category/product-support/self-support-knowledgebase/software-and-downloads/support-assist)
 
 [Ajustes de sistema com Wintoys](https://bogdan-patraucean.github.io/about/wintoys/)
 :::
