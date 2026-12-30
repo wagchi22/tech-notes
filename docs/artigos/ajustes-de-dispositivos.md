@@ -119,4 +119,4 @@ Mantenha os drivers atualizados.
 - **Criptografia:** WPA2/WPA3
 - **Canal:** Teste manualmente
 - **Largura de banda:** 80 MHz (160 MHz ou mais apenas perto do roteador, sem vizinhos ou radares DFS)
-- **SQM QoS:** FQ-CoDel (com limite de 90% da banda)
+- **SQM QoS:** Fq_codel + simplest_tbf.qos (melhor equilíbrio entre controle/velocidade)
