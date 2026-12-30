@@ -18,7 +18,7 @@ Usar `Vivo` torna a imagem mais brilhante mas bloqueia algumas opções como Map
 - **Energy Saving:** Desativado
 - **HDMI Ultra HD Deep Color:** Ativado
 - **ALLM:** Ativado
-- **Just Scan:** Ativado
+- **Just Scan:** Automático
 - **Modo de Imagem:** Avançado (Vivo em HDR) 
 - **Backlight:** 60 (100 em HDR) 
 - **Contraste:** 85 (100 em HDR) 
@@ -26,13 +26,13 @@ Usar `Vivo` torna a imagem mais brilhante mas bloqueia algumas opções como Map
 - **Nitidez:** 0
 - **Cor:** 50 (70 em HDR) 
 - **Tom:** 0
-- **Temperatura de cor:** Quente/W40
+- **Temperatura de cor:** Morno2/W40
 - **Gama:** Médio/2.2
 - **Nível de Preto:** Automático
-- **Gama de Cores:** Automático (bloqueado no Vivo em HDR/usa Estendido por padrão) 
-- **Cor Dinâmica:** Desativado (bloqueado no Vivo em HDR/usa Alto por padrão) 
-- **Contraste Dinâmico:** Desativado (bloqueado no Vivo em HDR/usa Alto por padrão) 
-- **Mapeamento Dinâmico de Tons:** Desativado (bloqueado no Vivo em HDR/usa Ativado por padrão)
+- **Gama de Cores:** Automático¹
+- **Cor Dinâmica:** Desativado²
+- **Contraste Dinâmico:** Desativado²
+- **Mapeamento Dinâmico de Tons:** Desativado³
 - **Clear White:** Desativado
 - **Super Resolução:** Desativado
 - **Realce de Contorno:** Desativado
@@ -43,8 +43,11 @@ Usar `Vivo` torna a imagem mais brilhante mas bloqueia algumas opções como Map
 - **Cinema Real:** Ativado (automaticamente)
 - **Full LED:** Alto
 - **TruMotion:** Desativado
-- **Modo de Som:** Padrão (Clear Voice em streaming)
-- **Volume Automático:** Ativado
+- **Modo de Som:** Clear Voice (streaming) Jogos (jogos)
+
+¹ Bloqueado no Vivo em HDR (usa Estendido por padrão)<br>
+² Bloqueado no Vivo em HDR (usa Alto por padrão)<br>
+³ Bloqueado no Vivo em HDR (usa Ativado por padrão)<br>
 
 ## Fire TV
 
@@ -63,24 +66,26 @@ Nem todos os jogos usam a calibração HDR do console.
 - **Faixa RGB:** Automático
 - **HDR:** Quando compatível
 - **Calibração do HDR:** Quase invisível (1-2) mínimo (3)
-- **HDR em jogos:** Pesquise, teste e ajuste se necessário
+- **HDR em jogos:** Teste manualmente
 
 ## PC Dell
 
 :::tip ✅ Dicas
-Atualize os drivers com [SupportAssist](https://www.dell.com/support/contents/pt-br/category/product-support/self-support-knowledgebase/software-and-downloads/support-assist)
+Mantenha os drivers atualizados.
 
-[Ajustes de sistema com Wintoys](https://bogdan-patraucean.github.io/about/wintoys/)
+[Ajustes avançados para Windows](https://rayenghanmi.github.io/rytunex/)
+
+[O que é Latência DPC](https://www.sweetwater.com/sweetcare/articles/causes-of-dpc-latency-and-how-to-fix-them/)
 :::
 
-- **Aprimoramentos do Waves MaxxAudioPro:** Desativado
 - **Aprimoramento de áudio do dispositivo:** Voice Clarity
 - **Sensibilidade do microfone:** +10.0 dB
-- **Aceleração do mouse no Windows e em jogos:** Desativado
-- **Plano de energia:** Alto desempenho
-- **Adaptador Wi-Fi:**
-    - **Economia de energia MIMO:** Sem SMPS
-    - **U-APSD:** Desativado
+- **Aceleração do mouse no Windows e jogos:** Desativado
+- **Política de discos externos:** Melhor desempenho
+- **Integridade de memória:** Desativado
+- **Plano de energia:** Alto desempenho (consumo levemente maior de energia)
+- **Intel Speedstep/C-States:** Desativado (consumo levemente maior de energia)
+- **Fastboot:** Automático
 
 ## Monitor Dell
 
@@ -94,26 +99,24 @@ Atualize os drivers com [SupportAssist](https://www.dell.com/support/contents/pt
 
 :::tip ✅ Dicas
 
+[Como configurar SQM no OpenWrt](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)
+
+[Entendendo o Wi-Fi 4/5/6/6E/7/8](https://www.wiisfi.com/)
+
 [Posicionando melhor o roteador](https://www.tp-link.com/br/support/faq/455/)
 
 [Ligando os equipamentos direto no modem](https://forum.adrenaline.com.br/threads/problema-serio-com-bufferbloat.692012/post-1075993822)
 
 [Tipos de configuração rede](https://forum.adrenaline.com.br/threads/configuracao-de-roteadores-repetidores-dicas-duvidas-e-configuracoes.682601/)
 
-[Diagnóstico de rede com o MTR](como-usar-o-mtr.md)
+[Como diagnosticar a rede](como-diagnosticar-a-rede.md)
 
-[O que é e como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
-
-[Análise de rede com WiFiman](https://wifiman.com/)
+[Como resolver o Bufferbloat](https://vmia.com.br/o-que-e-bufferbloat-como-resolver/)
 :::
 
-- **DNS:** Automático (configure no dispositivo se necessário)
+- **DNS:** Cloudflare/Google
 - **Band Steering:** Desativado
 - **Criptografia:** WPA2/WPA3
-- **Canal:** Automático
-- **Largura de banda:** Máximo
-- **QoS:** Limitado em 90% down/up
-
-## HD externo
-
-- **Política de melhor desempenho da unidade:** Ativado
+- **Canal:** Teste manualmente
+- **Largura de banda:** 80 MHz (160 MHz ou mais apenas perto do roteador, sem vizinhos ou radares DFS)
+- **SQM QoS:** FQ-CoDel (com limite de 90% da banda)
