@@ -117,7 +117,7 @@ Mantenha os drivers atualizados.
 
 - **DNS:** Cloudflare/Google
 - **Band Steering:** Desativado
-- **Criptografia:** WPA2/WPA3
-- **Canal:** Teste manualmente
-- **Largura de banda:** 80 MHz (160 MHz ou mais apenas perto do roteador, sem vizinhos ou radares DFS)
+- **Criptografia:** WPA2 (WPA3 somente se toda a rede suportar)
+- **Canal:** 6 (2.4G) 44 (5G)
+- **Largura de banda:** 20 MHz (2.4G) 80 MHz (5G)
 - **SQM QoS:** Fq_codel + simplest_tbf.qos (melhor equilíbrio entre controle/velocidade)
