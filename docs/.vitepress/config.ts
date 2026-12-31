@@ -221,7 +221,7 @@ export default defineConfig({
           { text: "🍿 Como configurar o Servarr", link: "/artigos/como-configurar-o-servarr" },
           { text: "🖥️ Como configurar o Docker", link: "/artigos/como-configurar-o-docker" },
           { text: "⛵ Como configurar o Chrome", link: "/artigos/como-configurar-o-chrome" },
-          { text: "📈 Como usar o MTR", link: "/artigos/como-usar-o-mtr" },
+          { text: "📈 Como diagnosticar a rede", link: "/artigos/como-diagnosticar-a-rede" },
           { text: "📦 Como usar o Winget", link: "/artigos/como-usar-o-winget" }
         ]
       },
