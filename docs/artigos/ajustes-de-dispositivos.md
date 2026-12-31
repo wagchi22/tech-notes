@@ -82,6 +82,7 @@ Mantenha os drivers atualizados.
 - **Sensibilidade do microfone:** +10.0 dB
 - **Aceleração do mouse no Windows e jogos:** Desativado
 - **Política de discos externos:** Melhor desempenho
+- **Economia de energia MIMO do adaptador Wi-Fi:** Desativado
 - **Integridade de memória:** Desativado
 - **Plano de energia:** Alto desempenho (consumo levemente maior de energia)
 - **Intel Speedstep/C-States:** Desativado (consumo levemente maior de energia)
